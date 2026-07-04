@@ -1,0 +1,134 @@
+.skills.section {
+      padding: 100px 0;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 70px;
+    }
+
+    .section-title h2 {
+      font-weight: 800;
+      color: #ffffff;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      margin-bottom: 20px;
+      position: relative;
+      display: inline-block;
+    }
+
+    .section-title p {
+      color: #b0b0b0;
+      max-width: 800px;
+      margin: 20px auto 0;
+      line-height: 1.8;
+      font-size: 1.05rem;
+    }
+
+    /* 🌟 PRO SKILL CARD DESIGN 🌟 */
+    .skill-card {
+    background: transparent;
+      border: 1px solid rgba(0, 255, 115, 0.4);
+      border-radius: 20px;
+      padding: 40px 20px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5), inset 0 0 15px rgba(0, 255, 115, 0.05);
+      transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+      position: relative;
+      overflow: hidden;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* 🌟 CARD HOVER (Green to Orange) 🌟 */
+    .skill-card:hover {
+      transform: translateY(-10px);
+      border-color: #ff8c00;
+      box-shadow: 0 15px 35px rgba(255, 140, 0, 0.2), inset 0 0 20px rgba(255, 140, 0, 0.1);
+      opacity: 0.95; /* Halka sa fade as requested */
+    }
+
+    /* 🌟 CIRCULAR PROGRESS RINGS 🌟 */
+    .circular-progress {
+      position: relative;
+      width: 150px;
+      height: 150px;
+      margin-bottom: 25px;
+    }
+
+    .circular-progress svg {
+      width: 100%;
+      height: 100%;
+      transform: rotate(-90deg); /* Ring ko top se start karne ke liye */
+    }
+
+    /* Background Ring (Grey) */
+    .circular-progress circle.bg {
+      fill: none;
+      stroke: rgba(255, 255, 255, 0.05);
+      stroke-width: 8;
+    }
+
+    /* Main Animated Ring (Green Default) */
+    .circular-progress circle.progress-ring {
+      fill: none;
+      stroke: #00ff73;
+      stroke-width: 8;
+      stroke-linecap: round;
+      stroke-dasharray: 408; /* Circumference of circle with r=65 (2 * PI * 65) */
+      stroke-dashoffset: 408; /* Start at 0% */
+      transition: stroke-dashoffset 2s cubic-bezier(0.23, 1, 0.32, 1), stroke 0.5s ease, filter 0.5s ease;
+      filter: drop-shadow(0 0 8px rgba(0, 255, 115, 0.8));
+    }
+
+    /* Ring Hover Effect (Orange) */
+    .skill-card:hover .circular-progress circle.progress-ring {
+      stroke: #ff8c00;
+      filter: drop-shadow(0 0 12px rgba(255, 140, 0, 0.9));
+    }
+
+    /* Percentage Text in Center */
+    .percent-text {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      font-size: 1.8rem;
+      font-weight: 800;
+      color: #ffffff;
+      transition: color 0.5s ease;
+    }
+
+    .skill-card:hover .percent-text {
+      color: #ff8c00;
+    }
+
+    /* Text & Icon Styles */
+    .skill-title {
+      font-size: 1.3rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      margin-bottom: 10px;
+      color: #e0e0e0;
+      transition: color 0.5s ease;
+    }
+
+    .skill-icon {
+      font-size: 2rem;
+      color: #00ff73;
+      transition: all 0.5s ease;
+      opacity: 0.8;
+    }
+
+    .skill-card:hover .skill-title {
+      color: #ffffff;
+    }
+
+    .skill-card:hover .skill-icon {
+      color: #ff8c00;
+      transform: scale(1.1);
+      opacity: 1;
+    }

@@ -1,0 +1,39 @@
+
+    .section-title { margin-bottom: 50px; text-align: center; }
+   
+
+    .resume-card {
+      background: rgba(255, 255, 255, 0.03);
+      border: 2px solid #00ff73;
+      border-radius: 20px;
+      padding: 30px;
+      margin-bottom: 30px;
+      height: 450px; 
+      display: flex;
+      flex-direction: column;
+      color: #ffffff;
+      transition: all 0.4s ease;
+      box-shadow: 0 0 15px rgba(0, 255, 115, 0.2);
+      overflow-y: auto;
+    }
+
+    .resume-card:hover {
+      border-color: #ff8c00;
+      box-shadow: 0 0 25px rgba(255, 140, 0, 0.4);
+    }
+
+    .resume-card h4, .resume-card h5, .resume-card .sub-heading, .resume-card .resume-title {
+      color: #00ff73;
+      transition: color 0.4s ease;
+    }
+
+    .resume-card:hover h4, .resume-card:hover h5, .resume-card:hover .sub-heading, .resume-card:hover .resume-title {
+      color: #ff8c00;
+    }
+
+    .sub-heading { font-weight: 700; margin-top: 15px; margin-bottom: 5px; font-size: 1.1rem; }
+    ul { list-style: none; padding-left: 0; }
+    ul li { margin-bottom: 8px; font-size: 1rem; color: #ffffff; }
+    p { font-size: 1.5rem; opacity: 0.9; color: #ffffff; }
+    a { color: #00ff73; text-decoration: none; }
+    a:hover { color: #ff8c00; }

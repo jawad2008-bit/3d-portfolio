@@ -1,0 +1,15 @@
+  /* Hover Effects */
+    .btn-submit { 
+      background: transparent !important; 
+      color: #ff8c00 !important; 
+      transition: all 0.3s ease !important; 
+    }
+    .btn-submit:hover { background: #ff8c00 !important; color: #ffffff !important; }
+    
+    .info-wrap, .php-email-form {
+      background: transparent !important;
+      border: 1px solid #00ff73 !important;
+      transition: all 0.4s ease;
+    }
+    .info-wrap:hover, .php-email-form:hover { border-color: #ff8c00 !important; }
+ 

@@ -1,0 +1,246 @@
+body{
+    background-image: url(jawad-king.png);
+
+    
+    background-size: cover;        /* Image ko pura stretch/cover karega */
+    background-position: center;   /* Image ko center mein rakhega */
+    background-repeat: no-repeat;  /* Image repeat nahi hogi */
+    background-attachment: fixed;  /* Ye line image ko screen par fix kar degi */
+    min-height: 100vh;             /* Puri screen ki height lega */
+    width: 100%;                   /* Puri width lega */
+    color: white;
+    padding: 3rem;
+}
+
+*{
+    
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+
+
+
+ /* Glassmorphism Navbar Container */
+.glass {
+   
+  background: transparent;
+}
+
+/* Fixed positioning aur width control */
+.fixed {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+}
+
+.w-full {
+    width: 100%;
+}
+
+.z-50 {
+    z-index: 50;
+}
+
+.p-4 {
+    padding: 1rem;
+}
+
+/* Flexbox layout row direction ke liye */
+.max-w-6xl {
+    max-width: 72rem;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Logo Styling */
+.text-2xl {
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    color: #60a5fa; /* Blue-400 color */
+}
+
+/* Navigation Links (Row Direction) */
+.md\:flex {
+    display: flex;
+    flex-direction: row; /* Nav links ko ek line me lane ke liye */
+    gap: 2rem; /* Links ke beech ka gap */
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* Links Styling */
+.md\:flex a {
+    text-decoration: none;
+    font-size: 0.875rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #cbd5e1; /* Gray-300 color */
+    transition: color 0.3s ease;
+}
+
+/* Hover Effect */
+.md\:flex a:hover {
+    color: #60a5fa; /* Hover karne par blue color */
+}
+
+.logo{
+    text-decoration: none; /* Isse niche ki underline hat jayegi */
+    color: #3498db;        /* Jo bhi color aapko pasand ho (Yahan maine Blue rakha hai) */
+    transition: color 0.3s ease;
+}
+
+    /* main section */
+
+    main{
+        overflow: hidden;
+        display: flex;
+        flex: 1;
+        flex-direction: column;
+        justify-content:space-between;
+        min-height:85vh;
+    }
+
+    .title-section{
+        margin-top: 3rem;
+    }
+
+    main h1{
+        text-align: center;
+        font-size: 7rem;
+        font-weight: 900;
+        letter-spacing: 5px;
+        line-height: 1;
+        background-image: linear-gradient(rgb(133,133,133),rgb(255,255,255));
+        color: transparent;
+        background-clip: text;
+    }
+
+    .location{
+        margin-top: 2rem;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .location p{
+        background-image:linear-gradient(to right,#76b0ab,#ffffff,#842626);
+          color: transparent;
+        background-clip: text;
+        font-size: 1.5rem;
+    }
+
+    .bio-section{
+        margin-top: 100px;
+        margin-bottom: 2rem;
+    }
+
+    .bio{
+        font-size: 1rem;
+        line-height: 1.6;
+        font-weight: 300;
+        letter-spacing: 1px;
+        max-width: 22rem;
+    }
+
+    .scroll-down{
+        height:5rem;
+        width:2rem;
+        position: absolute;
+        right: 2%;
+        bottom: 5%;
+        border-radius: 50px;
+        cursor: pointer;
+        box-shadow: 0 0 10px rgba(255,255,255,0.5);
+    }
+
+    .scroll-down::before,
+    .scroll-down::after{
+        content: "";
+        position: absolute;
+        top: 20%;
+        left: 50%;
+        height: 10px;
+        width: 10px;
+        transform: translate(-50%,-100%) rotate(45deg);
+        border: 2px solid lightgray;
+        border-top:transparent;
+        border-left: transparent;
+        animation: scroll-down 3s ease-in-out infinite;
+    }
+
+    .scroll-down::before{
+        top: 30%;
+        animation-delay: 0.8s;
+    }
+
+    @keyframes scroll-down{
+        0%{
+            opacity: 0;
+        }
+        30%,60%{
+            opacity: 1;
+        }
+        100%{
+            opacity: 0;
+            top: 90%;
+        }
+
+    }
+
+    /* 3d plannet */
+
+.plannet-3D{
+    position: absolute;
+    top: -20%;
+    right: -14%;
+    width: 130%;
+    height: 130%;
+    margin-top: 140px;
+}
+
+@media (max-width:1400px){
+    main h1{
+        font-style: 6.3rem;
+        letter-spacing: 0;
+    }
+}
+
+@media (max-width:768px){
+    main h1 {
+        display: none;
+    }
+    .bio-section{
+        margin-bottom: 1rem;
+    }
+    .bio{
+        font-size: 0.8rem;
+        max-width: 15rem;
+    }
+    .location p{
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width:480px){
+    body{
+        padding: 1rem;
+    }
+    .logo{
+        font-size: 1.2rem;
+    }
+
+    .contact-btn{
+        padding: 0.4rem 1.5rem;
+        font-size: 0.9rem;
+    }
+}
